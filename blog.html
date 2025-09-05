@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog - Asia en Colombia</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Encabezado -->
+    <header>
+      <div class="logo">
+        <img src="Fotos/Logo Japones.png" alt="Logo" width="100" />
+        <h1>🥢 Asia en Colombia</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+          <li><a href="blog.html" class="activo">Blog</a></li>
+          <li><a href="contactanos.html">Contáctanos</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Contenido -->
+    <main class="info">
+      <h2>Blog Gastronómico</h2>
+      <article class="card">
+        <h3>🍜 El secreto del Ramen auténtico</h3>
+        <p>
+          El ramen japonés se prepara con caldos cocinados por horas y fideos
+          frescos. Descubre cómo lo hacemos en nuestro restaurante.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>🥢 Cómo comer sushi correctamente</h3>
+        <p>
+          ¿Sabías que el sushi se debe comer de un solo bocado? Te contamos más
+          curiosidades.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>🍋 Ceviches con toque asiático</h3>
+        <p>
+          Fusionamos sabores peruanos con ingredientes japoneses. ¡El resultado
+          te encantará!
+        </p>
+      </article>
+    </main>
+
+    <!-- Pie -->
+    <footer class="site-footer">
+      <p>&copy; 2025 Asia en Colombia</p>
+      <div class="container"></div>
+    </footer>
+    <div class="social-media">
+      <p><strong>¡Síguenos!</strong></p>
+      <div class="icons">
+        <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+          <img src="Fotos/facebook-logo-3.png" alt="Facebook" width="50" />
+        </a>
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+          <img src="Fotos/instagram logo.png" alt="Instagram" width="50" />
+        </a>
+        <a
+          href="https://www.tiktok.com/es/"
+          target="_blank"
+          aria-label="tiktok"
+        >
+          <img src="Fotos/Logo tiktok.webp" alt="tiktok" width="50" />
+        </a>
+      </div>
+    </div>
+
+    <!-- Botón flotante de música -->
+    <div class="music-player">
+      <button id="musicBtn">🎵</button>
+    </div>
+
+    <audio id="bgMusic" loop>
+      <source src="musica-relajante.mp3" type="audio/mpeg" />
+      Tu navegador no soporta audio.
+    </audio>
+
+    <style>
+      /* Botón flotante arriba a la derecha */
+      .music-player {
+        position: fixed;
+        top: 15px;
+        right: 20px;
+        z-index: 2000;
+      }
+
+      #musicBtn {
+        background: linear-gradient(135deg, #ff4757, #e84118);
+        border: none;
+        border-radius: 50%;
+        width: 55px;
+        height: 55px;
+        font-size: 24px;
+        color: #fff;
+        cursor: pointer;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        transition: transform 0.2s, background 0.3s;
+      }
+
+      #musicBtn:hover {
+        transform: scale(1.1);
+        background: linear-gradient(135deg, #e84118, #c23616);
+      }
+    </style>
+
+    <script>
+      const music = document.getElementById("bgMusic");
+      const btn = document.getElementById("musicBtn");
+      let isPlaying = false;
+
+      btn.addEventListener("click", () => {
+        if (!isPlaying) {
+          music.play();
+          isPlaying = true;
+          btn.textContent = "⏸️"; // cambia a pausa
+        } else {
+          music.pause();
+          isPlaying = false;
+          btn.textContent = "🎵"; // vuelve al icono música
+        }
+      });
+    </script>
+    <script src="js/music.js"></script>
+  </body>
+</html>

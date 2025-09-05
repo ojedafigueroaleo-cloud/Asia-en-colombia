@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asia en Colombia</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/a2e0d5c8f4.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- Encabezado con logo -->
+    <header>
+      <div class="logo">
+        <img src="Fotos/Logo Japones.png" alt="Logo restaurante" width="100" />
+        <h1>🥢 Asia en Colombia</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+          <li><a href="sobre-nosotros.html">Blog</a></li>
+          <li><a href="contactanos.html">Contáctanos</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Mensaje de bienvenida dinámico -->
+    <section id="mensaje-bienvenida"></section>
+
+    <!-- Información del restaurante -->
+    <section class="info">
+      <h2>Las Mejores</h2>
+      <p>
+        Preparamos la mejor comida asiática que has probado. Ven y disfruta de
+        estas delicias.
+      </p>
+
+      <h3>📍 Dirección</h3>
+      <p>
+        Dg 75 #74-20, Laureles - Estadio, Medellín, Laureles, Medellín,
+        Antioquia
+      </p>
+
+      <h3>📞 Teléfono</h3>
+      <p>3112564856</p>
+
+      <h3>🕐 Horarios</h3>
+      <p>
+        5pm - 2am de lunes a viernes <br />
+        6pm - 3am sábados y domingos
+      </p>
+      <h2>Nos reservamos el derecho de admisión</h2>
+    </section>
+
+    <!-- Menú de comidas asiáticas -->
+    <main>
+      <article class="card">
+        <div class="contenedor">
+          <img src="Fotos/Menu1.jpg" alt="Sushi" />
+          <video class="video" muted loop>
+            <source
+              src="videos/ssvid.net---Sushi-Fácil-Em-15-Segundos-E-Nunca-Mais-Compre_1080p.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        <h2 class="titulo-receta">Sushi</h2>
+        <p>El clásico japonés con arroz avinagrado y pescado fresco.</p>
+        <a href="sushi.html" class="btn">Ver</a>
+      </article>
+
+      <article class="card">
+        <div class="contenedor">
+          <img src="Fotos/Menu2.webp" alt="Ceviche" />
+          <video class="video" muted loop>
+            <source
+              src="videos/ssvid.net---Con-este-coctel-de-camarón-A-poco-no-se-les_v720P.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        <h2 class="titulo-receta">Ceviche</h2>
+        <p>Una versión asiática con sabores frescos y cítricos.</p>
+        <a href="ceviches.html" class="btn">Ver</a>
+      </article>
+
+      <article class="card">
+        <div class="contenedor">
+          <img src="Fotos/menu3.webp" alt="Ramen" />
+          <video class="video" muted loop>
+            <source
+              src="videos/ssvid.net--RAMEN-CASERO-FÁCIL-Y-SENCILLO-Está-riquísimo-youtubeshorts-shorts_v720P.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        <h2 class="titulo-receta">Ramen</h2>
+        <p>
+          Fideos calientes en caldo intenso, acompañados de huevo y verduras.
+        </p>
+        <a href="ramen.html" class="btn">Ver</a>
+      </article>
+
+      <article class="card">
+        <div class="contenedor">
+          <img src="Fotos/Menu4.jpg" alt="Onigiri" />
+          <video class="video" muted loop>
+            <source
+              src="videos/ssvid.net--Onigiri-en-20-segundos-shorts_v720P.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+        <h2 class="titulo-receta">Onigiri</h2>
+        <p>Bolas de arroz rellenas, un snack japonés delicioso.</p>
+        <a href="onigiri.html" class="btn">Ver</a>
+      </article>
+    </main>
+    <!-- Formulario Opiniones -->
+    <section class="form-section">
+      <h2>📝 Deja tu opinión</h2>
+      <form id="form-opinion">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" required />
+
+        <label for="comentario">Comentario:</label>
+        <textarea id="comentario" required></textarea>
+
+        <button type="submit" class="btn">Enviar Opinión</button>
+      </form>
+      <div id="opiniones-lista"></div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="site-footer">
+      <p>&copy; 2025 Asia en Colombia</p>
+      <div class="container"></div>
+    </footer>
+    <div class="social-media">
+      <p><strong>¡Síguenos!</strong></p>
+      <div class="icons">
+        <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+          <img src="Fotos/facebook-logo-3.png" alt="Facebook" width="50" />
+        </a>
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+          <img src="Fotos/instagram logo.png" alt="Instagram" width="50" />
+        </a>
+        <a
+          href="https://www.tiktok.com/es/"
+          target="_blank"
+          aria-label="tiktok"
+        >
+          <img src="Fotos/Logo tiktok.webp" alt="tiktok" width="50" />
+        </a>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+      document.querySelectorAll(".contenedor").forEach((contenedor) => {
+        const video = contenedor.querySelector(".video");
+
+        contenedor.addEventListener("mouseenter", () => {
+          video.play();
+        });
+
+        contenedor.addEventListener("mouseleave", () => {
+          video.pause();
+          video.currentTime = 0;
+        });
+      });
+    </script>
+
+    <script src="js/music.js"></script>
+    <!-- Botón flotante de música -->
+    <div class="music-player">
+      <button id="musicBtn">🎵</button>
+    </div>
+
+    <audio id="bgMusic" loop>
+      <source src="musica-relajante.mp3" type="audio/mpeg" />
+      Tu navegador no soporta audio.
+    </audio>
+
+    <style>
+      /* Botón flotante arriba a la derecha */
+      .music-player {
+        position: fixed;
+        top: 15px;
+        right: 20px;
+        z-index: 2000;
+      }
+
+      #musicBtn {
+        background: linear-gradient(135deg, #ff4757, #e84118);
+        border: none;
+        border-radius: 50%;
+        width: 55px;
+        height: 55px;
+        font-size: 24px;
+        color: #fff;
+        cursor: pointer;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        transition: transform 0.2s, background 0.3s;
+      }
+
+      #musicBtn:hover {
+        transform: scale(1.1);
+        background: linear-gradient(135deg, #e84118, #c23616);
+      }
+    </style>
+
+    <script>
+      const music = document.getElementById("bgMusic");
+      const btn = document.getElementById("musicBtn");
+      let isPlaying = false;
+
+      btn.addEventListener("click", () => {
+        if (!isPlaying) {
+          music.play();
+          isPlaying = true;
+          btn.textContent = "⏸️"; // cambia a pausa
+        } else {
+          music.pause();
+          isPlaying = false;
+          btn.textContent = "🎵"; // vuelve al icono música
+        }
+      });
+    </script>
+  </body>
+</html>

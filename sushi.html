@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sushi - Comida Asiática</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🍣 Sushi</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sushi.html">Sushi</a></li>
+          <li><a href="ceviches.html">Ceviches</a></li>
+          <li><a href="ramen.html">Ramen</a></li>
+          <li><a href="onigiri.html">Onigiri</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <article class="card">
+        <img src="Fotos/nigiri sushi.jpg" alt="Sushi nigiri" />
+        <h2 class="titulo-receta">Nigiri Sushi</h2>
+        <p>Arroz moldeado a mano con pescado fresco encima.</p>
+        <button class="btn guardar">🛒 Añadir al carrito</button>
+      </article>
+
+      <article class="card">
+        <img src="Fotos/Maki Sushi.webp" alt="Sushi maki" />
+        <h2 class="titulo-receta">Maki Sushi</h2>
+        <p>Rollos de alga nori rellenos de arroz, pescado y vegetales.</p>
+        <button class="btn guardar">🛒 Añadir al carrito</button>
+      </article>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Comida Asiática</p>
+    </footer>
+
+    <!-- Botón flotante de música -->
+    <div class="music-player">
+      <button id="musicBtn">🎵</button>
+    </div>
+
+    <audio id="bgMusic" loop>
+      <source src="musica-relajante.mp3" type="audio/mpeg" />
+      Tu navegador no soporta audio.
+    </audio>
+
+    <style>
+      /* Botón flotante arriba a la derecha */
+      .music-player {
+        position: fixed;
+        top: 15px;
+        right: 20px;
+        z-index: 2000;
+      }
+
+      #musicBtn {
+        background: linear-gradient(135deg, #ff4757, #e84118);
+        border: none;
+        border-radius: 50%;
+        width: 55px;
+        height: 55px;
+        font-size: 24px;
+        color: #fff;
+        cursor: pointer;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        transition: transform 0.2s, background 0.3s;
+      }
+
+      #musicBtn:hover {
+        transform: scale(1.1);
+        background: linear-gradient(135deg, #e84118, #c23616);
+      }
+    </style>
+
+    <script>
+      const music = document.getElementById("bgMusic");
+      const btn = document.getElementById("musicBtn");
+      let isPlaying = false;
+
+      btn.addEventListener("click", () => {
+        if (!isPlaying) {
+          music.play();
+          isPlaying = true;
+          btn.textContent = "⏸️"; // cambia a pausa
+        } else {
+          music.pause();
+          isPlaying = false;
+          btn.textContent = "🎵"; // vuelve al icono música
+        }
+      });
+    </script>
+
+    <script src="js/music.js"></script>
+  </body>
+</html>

@@ -1,0 +1,361 @@
+/* Fuente y estilos generales */
+body {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff8f0;
+  color: #333;
+}
+
+header {
+  background: #ff7043;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+header .logo img {
+  border-radius: 50%;
+}
+
+/* Menú navegación */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Mensaje de bienvenida */
+#mensaje-bienvenida {
+  background: #ffe0b2;
+  text-align: center;
+  padding: 15px;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Info del restaurante */
+.info {
+  background: #fff3e0;
+  padding: 20px;
+  margin: 20px auto;
+  width: 80%;
+  border-radius: 10px;
+  text-align: center;
+}
+.info h3 {
+  color: #ff7043;
+}
+
+/* Mapa */
+.mapa {
+  width: 80%;
+  margin: 20px auto;
+  text-align: center;
+}
+.mapa iframe {
+  border-radius: 10px;
+}
+
+/* Tarjetas de menú */
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  width: 90%;
+  margin: auto;
+}
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 15px;
+}
+.card img {
+  width: 150px;
+  border-radius: 10px;
+}
+.card h2 {
+  margin: 10px 0;
+  color: #e64a19;
+}
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: #ff7043;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.btn:hover {
+  background: #e64a19;
+}
+
+/* Pie de página */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+footer a {
+  color: #ff7043;
+  margin-left: 10px;
+}
+.social-media {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: rgb(255, 255, 255);
+  padding: 10px 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  z-index: 999;
+}
+
+.social-media p {
+  margin: 0;
+  font-weight: bold;
+  font-size: 14px;
+}
+/* Formularios */
+.form-section {
+  width: 80%;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff3e0;
+  border-radius: 10px;
+}
+.form-section h2 {
+  color: #e64a19;
+  text-align: center;
+}
+.form-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.form-section input,
+.form-section textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+.hidden {
+  display: none;
+}
+#opiniones-lista {
+  margin-top: 20px;
+  padding: 10px;
+  background: white;
+  border-radius: 5px;
+}
+.card img {
+  width: 150px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card img:hover {
+  transform: scale(1.1); /* Hace que la imagen se agrande */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* Da un efecto de sombra */
+}
+/* Contáctanos */
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+/* Formulario */
+.form-section {
+  flex: 1;
+  min-width: 300px;
+  background: #fff8f0;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-section label {
+  display: block;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.form-section input,
+.form-section textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.form-section input:focus,
+.form-section textarea:focus {
+  outline: none;
+  border: 1px solid #ff6600;
+  box-shadow: 0 0 5px rgba(255, 102, 0, 0.5);
+}
+
+.form-section .btn {
+  background: #ff6600;
+  color: white;
+  font-size: 16px;
+  border: none;
+  padding: 10px;
+  margin-top: 15px;
+  cursor: pointer;
+  width: 100%;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.form-section .btn:hover {
+  background: #e65c00;
+}
+
+/* Sección del mapa */
+.map-section {
+  flex: 1;
+  min-width: 300px;
+  background: #fff8f0;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Contenedor flex para contacto ===== */
+.contact-container {
+  display: flex;
+  flex-direction: row; /* ✅ Esto asegura que estén uno al lado del otro */
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* Mapa (izquierda ahora) */
+.map-section {
+  flex: 1;
+  background: #fff8f0;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+/* Formulario (derecha ahora) */
+.form-section {
+  flex: 1;
+  background: #fff8f0;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+card {
+  width: 250px; /* ancho fijo de la tarjeta */
+  text-align: center; /* centra el texto debajo */
+  margin: 10px;
+}
+
+.contenedor {
+  position: relative;
+  width: 100%;
+  height: 180px; /* altura del bloque de la imagen/video */
+  overflow: hidden;
+  border-radius: 10px; /* opcional: bordes redondeados */
+}
+
+.contenedor .imagen,
+.contenedor .video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* ajusta bien dentro del contenedor */
+  transition: opacity 0.3s ease;
+}
+
+.contenedor .video {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.contenedor:hover .imagen {
+  opacity: 0;
+}
+
+.contenedor:hover .video {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.audio-container {
+  margin-top: 20px;
+  text-align: center;
+}
+
+#audio-presentacion {
+  display: none; /* Ocultamos el reproductor nativo */
+}
+
+#btn-audio {
+  background: #d63031;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#btn-audio:hover {
+  background: #b71c1c;
+}
+
+.indicadores {
+  margin-top: 40px;
+}
+
+progress,
+meter {
+  width: 100%;
+  height: 20px;
+  margin-bottom: 15px;
+}
